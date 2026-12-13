@@ -37,6 +37,6 @@ The full recipe is in the `silence-detect-sfx-cutting` skill.
 
 The source videos are published by **Brand Name Audio** and may be described by their publisher or platform metadata using terms such as royalty-free. Those descriptions are not reproduced as a durable license grant in this repository and can change or vary by source video. Confirm the applicable terms on each source and retain evidence of permission before use, redistribution, or commercial deployment.
 
-This repository also does not currently include a standalone project license. Source availability and the processing description above do not grant permission to copy, modify, or redistribute either the project or the bundled audio.
+The [MIT License](../LICENSE) covers the plugin code and accompanying documentation. It does not grant permission to use, modify, or redistribute the third-party WAV files in `sfx/`.
 
 If you are a rights holder and want these clips removed from the repository, please open an issue at https://github.com/Capslockb/hermes-live-discord-agent-plugin/issues.

@@ -144,4 +144,6 @@ Use focused pull requests, preserve truthful capability labels, add tests for be
 
 ## License
 
-No standalone `LICENSE` file is currently included. Do not assume reuse or redistribution rights until the repository owner adds an explicit license.
+The plugin code and accompanying documentation are available under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the third-party WAV files in `sfx/`. Omit or replace them before redistributing the plugin unless you have separate permission. See [sound effect credits](docs/sfx-credits.md).
