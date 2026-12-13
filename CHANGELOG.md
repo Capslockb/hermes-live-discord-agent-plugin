@@ -6,7 +6,7 @@ This file records notable changes by release. Historical entries describe the re
 
 - The canonical repository is `Capslockb/hermes-live-discord-agent-plugin`.
 - The hand-written `README.md` and `docs/` tree are authoritative. Generated files under `docs-site/` are stale until they are rebuilt from corrected sources; see [Issue #6](https://github.com/Capslockb/hermes-live-discord-agent-plugin/issues/6).
-- No standalone `LICENSE` file is included. Do not assume reuse or redistribution rights.
+- The [MIT License](LICENSE) covers the plugin code and accompanying documentation, not the bundled sound effects.
 - Existing bundled WAV files do not have an established redistribution basis. Do not redistribute them as licensed project assets; removal is tracked in [Issue #16](https://github.com/Capslockb/hermes-live-discord-agent-plugin/issues/16).
 - Several optional integrations and control paths have open correctness or security work. Review the current issue tracker before deployment.
 
